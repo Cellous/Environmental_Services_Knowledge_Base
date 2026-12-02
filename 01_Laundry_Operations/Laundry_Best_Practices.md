@@ -15,6 +15,9 @@ Training topic: General Housekeeping and Energy and Cost Savings
 Important: Cleaning should progress from clean areas toward soiled linen areas to minimize cross-contamination.
 
 ## 2. Optimizing washing machine loads
+
+![Recommended Wash-Cylinder Capacity](images/wash-cylinder-capacity.jpeg)
+
 The course recommends approximately 75–80% full for effective washing. This allows sufficient movement of the fabric to produce mechanical scrubbing action while optimizing water and chemical consumption.
 
 Overloading reduces cleaning effectiveness. Underloading can waste water, chemicals, energy and labor.
