@@ -28,18 +28,14 @@ Commercial washing machines can communicate with electronically controlled, prog
 The training recommends regular calibration of these dispensing systems according to load size, fabric type and facility requirements.
 
 From an electronics and industrial controls perspective, this is an excellent example of automated process control.
-```text
-Washer controller
-Programmed wash formula
-Chemical dispensing system
-Controlled chemical dosage
-Washing cylinder
-Water + chemicals + mechanical action
-Processed linen
-Cleanliness and quality control
-```
+
+![Chemical Dispensing and Machine Maintenance](../images/chemical-dispensing-and-machine-maintenance.png)
+
 ## 4. Water temperature and energy conservation
 According to your training material:
+
+![Water Temperature and Energy Conservation](../images/water-temperature-and-energy-conservation.png)
+
 Approximately 90%
 Institutional washing energy attributed to heating water, according to the course.
 
