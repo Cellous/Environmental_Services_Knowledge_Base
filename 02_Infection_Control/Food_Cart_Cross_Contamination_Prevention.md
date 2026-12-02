@@ -32,3 +32,5 @@ airborne dust during housekeeping operations.
 
 Follow applicable regulations and facility-approved
 infection prevention and dietary service policies.
+
+![Recommended Departmental Workflow](../images/recommended-departmental-workflow.png)
