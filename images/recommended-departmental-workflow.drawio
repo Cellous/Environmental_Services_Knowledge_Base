@@ -1,0 +1,42 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="N3CmqvoXB_QtahvE4iYP">
+    <mxGraphModel dx="1189" dy="729" grid="0" gridSize="2" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8uOuYyafQOfmkwXwoOn0-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 28px;&quot;&gt;&lt;strong&gt;Recommended Departmental Workflow&lt;/strong&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="46" width="677" x="206" y="51" as="geometry" />
+        </mxCell>
+        <mxCell id="8uOuYyafQOfmkwXwoOn0-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;strong&gt;Nursing / CNAs&lt;/strong&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Complete resident meal service&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="91" width="313" x="390" y="259" as="geometry" />
+        </mxCell>
+        <mxCell id="8uOuYyafQOfmkwXwoOn0-6" edge="1" parent="1" source="8uOuYyafQOfmkwXwoOn0-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="547" y="250.20001220703125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8uOuYyafQOfmkwXwoOn0-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;strong&gt;Dietary Services&lt;/strong&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Deliver protected food carts&lt;/font&gt;" vertex="1">
+          <mxGeometry height="91" width="313" x="390" y="127" as="geometry" />
+        </mxCell>
+        <mxCell id="8uOuYyafQOfmkwXwoOn0-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;strong&gt;Food cart removal&lt;/strong&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Return carts to designated area&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="91" width="313" x="390" y="387" as="geometry" />
+        </mxCell>
+        <mxCell id="8uOuYyafQOfmkwXwoOn0-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;strong&gt;Environmental Services&lt;/strong&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Perform routine floor cleaning&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="91" width="313" x="386" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="8uOuYyafQOfmkwXwoOn0-7" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="546.5" y="350" as="sourcePoint" />
+            <mxPoint x="546.5" y="382.20001220703125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8uOuYyafQOfmkwXwoOn0-8" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="546.5" y="478" as="sourcePoint" />
+            <mxPoint x="546.5" y="510.20001220703125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
