@@ -1,1 +1,76 @@
+Environmental Services — Laundry Operations Reference Guide
+Training topic: General Housekeeping and Energy and Cost Savings
 
+## 1. Fire prevention and infection control
+| Task | Recommended frequency |
+| ---------- | ----------------- |
+| Clean dryer lint filters |	After each use |
+| Remove lint from washers, dryers, tables and other surfaces |	Continually |
+| Clean difficult-to-reach lint accumulation |	Scheduled maintenance |
+| Sweep laundry room floors |	End of each shift |
+| Sanitize laundry carts |	End of each shift |
+| Cover laundry carts |	During transportation and storage |
+| Wear appropriate PPE |	When handling soiled linen |
+
+Important: Cleaning should progress from clean areas toward soiled linen areas to minimize cross-contamination.
+
+## 2. Optimizing washing machine loads
+The course recommends approximately 75–80% full for effective washing. This allows sufficient movement of the fabric to produce mechanical scrubbing action while optimizing water and chemical consumption.
+
+Overloading reduces cleaning effectiveness. Underloading can waste water, chemicals, energy and labor.
+
+## 3. Chemical dispensing and machine maintenance
+Commercial washing machines can communicate with electronically controlled, programmable chemical dispensers.
+
+The training recommends regular calibration of these dispensing systems according to load size, fabric type and facility requirements.
+
+From an electronics and industrial controls perspective, this is an excellent example of automated process control.
+```text
+Washer controller
+Programmed wash formula
+Chemical dispensing system
+Controlled chemical dosage
+Washing cylinder
+Water + chemicals + mechanical action
+Processed linen
+Cleanliness and quality control
+```
+## 4. Water temperature and energy conservation
+According to your training material:
+Approximately 90%
+Institutional washing energy attributed to heating water, according to the course.
+
+
+Water heating: 90%Other: 10%
+
+Washing method	Course recommendation
+Low-temperature washing	71–77°F with appropriate bleach chemistry
+Hot-water washing in place of bleaching	Minimum 160°F for 25 minutes
+Modern laundry detergents	Some formulations can reduce microbial contamination without bleach
+
+These are course-provided figures, not independently verified operating specifications. Always follow approved facility wash formulas, manufacturer instructions and applicable infection-control requirements.
+
+## 5. Ozone laundry systems
+The course identifies potential benefits and disadvantages of ozone technology.
+Potential benefits	Potential disadvantages
+Reduced hot-water consumption	High installation costs
+Reduced traditional chemical usage	Limited qualified service technicians
+Shorter washing and drying cycles	Complex installation
+Microbial contamination reduction	Ozone exposure hazards
+Potential energy savings	Possible reduction in linen life
+
+This could be an interesting future research project involving industrial automation, environmental technology and cost-benefit analysis.
+
+## 6. Key performance indicators (KPIs)
+These are metrics I suggest tracking if you ever develop a laundry efficiency improvement project.
+Performance indicator	Measurement
+Water consumption	Gallons per load
+Electricity consumption	kWh per load
+Chemical consumption	Ounces per load
+Laundry turnaround	Within 48 hours, per training
+Rewash rate	Percentage of loads rewashed
+Equipment downtime	Hours per month
+Lost clothing	Incidents per month
+Preventive maintenance	Scheduled versus completed tasks
+
+Tracking these could help quantify operational improvements rather than simply describing them.
