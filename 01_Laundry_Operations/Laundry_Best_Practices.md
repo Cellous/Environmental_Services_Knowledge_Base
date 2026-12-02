@@ -16,7 +16,7 @@ Important: Cleaning should progress from clean areas toward soiled linen areas t
 
 ## 2. Optimizing washing machine loads
 
-![Recommended Wash-Cylinder Capacity](images/wash-cylinder-capacity.png)
+![Recommended Wash-Cylinder Capacity](../images/wash-cylinder-capacity.png)
 
 The course recommends approximately 75–80% full for effective washing. This allows sufficient movement of the fabric to produce mechanical scrubbing action while optimizing water and chemical consumption.
 
@@ -77,3 +77,30 @@ Lost clothing	Incidents per month
 Preventive maintenance	Scheduled versus completed tasks
 
 Tracking these could help quantify operational improvements rather than simply describing them.
+
+---
+
+## Regulatory Standards and References
+
+### Centers for Disease Control and Prevention (CDC)
+
+- [Laundry and Bedding](https://www.cdc.gov/infection-control/hcp/environmental-control/laundry-bedding.html)
+- [Environmental Infection Control Recommendations](https://www.cdc.gov/infection-control/hcp/environmental-control/summary-recommendations.html)
+
+### Occupational Safety and Health Administration (OSHA)
+
+- [29 CFR 1910.1030 — Bloodborne Pathogens](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030)
+
+Relevant OSHA sections:
+
+- 1910.1030(d)(3) — Personal Protective Equipment
+- 1910.1030(d)(4) — Housekeeping
+- 1910.1030(d)(4)(iv) — Laundry
+
+### Disclaimer
+
+This document is an educational reference.
+Always follow applicable regulations, facility
+policies, and equipment manufacturer instructions.
+
+Last verified: December 1, 2026.
